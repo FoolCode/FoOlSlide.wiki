@@ -37,8 +37,8 @@ Always create a new entry on save, and always grab the latest created. This way 
 An import/export system would be very needed for this. Wiki export would work best, since it's predictable enough so it can be imported back.
 
 #### Comment Datamapper Object (to be created)
-We need to give support for threaded comments for the translations. It's not an issue to make threaded comments, as it's just translation_id and in case reply_to.  
-The issue is that translations can change in time. We have to save in each comment the creation time of the translation, so the user can hover on the comment and see to which translation it referred to. This is when we can gloriously use the true translation ID, that is like automatic versioning.
+We need to give support for threaded comments for the translations. It's not an issue to make threaded comments, as it's just trans_id and in case reply_to.  
+The issue is that translations have versions. We have to save in each comment the creation time of the translation, so the user can hover on the comment and see to which translation it referred to. This is when we can use the true translation ID, that is like automatic versioning.
 
 #### Attachments Datamapper Object (to be created)
 A very generic file entry. Let's say the group wants to add an HTML file along with the release with translation notes, this file will be included and downloadable anytime from the reader as single file or inside the ZIP.  
