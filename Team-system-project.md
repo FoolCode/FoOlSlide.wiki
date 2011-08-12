@@ -20,8 +20,15 @@ The folders would be like:
 
 I suppose the remapping of the URI can be done via the Team_Controller, and using routing. $this->uri->segment(2) and $this->uri->rsegment(2) will help. Not sure if the _remap() function can be used inside Team_Controller.
 
+## releases.php Datamapper model
 
+To create a way to track the releases for the team, we create a new releases Datamapper object. This is a peculiar object, because we use it more as a linking table than for anything else. We'll have to link objects to this.  
+The logic is that by searching a release, we get all the linked components. More detail follow.
 
+#### Chapter datamapper Object
+We will need more than a chapter_id for this, because we might need more collections of images around this. At FoOlRulez we call them "proofing reader". Therefore we'll add a "release_id" to the Chapter Datamapper object. This way we can search Chapter() by release_id and find all the versions of the edited chapter for this release. Through chapter we can also fetch all the data of the comic.  
+Chapters will be hidden before release state has been set to public.
 
-
-
+#### Translations Datamapper Object (to be created)
+We will have many bits of the same translation. Because we need each bubble separated and with coordinates, this will be basically a huge database of _translation of single lines_, rather than pages or whole chapters.  
+To keep the translation in order, we will link it to the chapter, that links to the release.
