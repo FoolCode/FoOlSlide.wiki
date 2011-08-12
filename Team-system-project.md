@@ -17,6 +17,7 @@ The folders would be like:
 * /application/controller/team/release.php (overview on single release)
 * /application/controller/team/translation.php (system to translate inside of foolslide, better documented later)
 * /application/controller/team/attachments.php (system to attach RAWs and eventual files to each release, private and public)
+* /application/controller/team/reader.php (manga reader with deactivable translation on the image and even threaded comments on it)
 
 I suppose the remapping of the URI can be done via the Team_Controller, and using routing. $this->uri->segment(2) and $this->uri->rsegment(2) will help. Not sure if the _remap() function can be used inside Team_Controller.
 
