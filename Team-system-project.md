@@ -31,4 +31,11 @@ Chapters will be hidden before release state has been set to public.
 
 #### Translations Datamapper Object (to be created)
 We will have many bits of the same translation. Because we need each bubble separated and with coordinates, this will be basically a huge database of _translation of single lines_, rather than pages or whole chapters.  
-To keep the translation in order, we will link it to the chapter, that links to the release.
+To keep the translation in order, we will link it to the release, and add a page_number field, to identify the page the translations belong to, without having to worry about having multiple chapters.  
+This would need an easy way to change page numbers in case pages are added in the middle, or removed.  
+We should make this object not overwritable: always create a new entry on save, and always grab the latest saved. This way we achieve wiki versioning, but on single lines.  
+An import/export system would be very needed for this. Wiki export would work best, since it's predictable enough so it can be imported back.
+
+#### Attachments Datamapper Object (to be created)
+A very generic file entry. Let's say the group wants to add an HTML file along with the release with translation notes, this file will be included and downloadable anytime from the reader as single file or inside the ZIP.  
+It can also be used to share RAWs in private, and other props needed for the scanlation, like PSDs.
