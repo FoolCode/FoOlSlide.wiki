@@ -38,7 +38,10 @@ An import/export system would be very needed for this. Wiki export would work be
 
 #### Comment Datamapper Object (to be created)
 We need to give support for threaded comments for the translations. It's not an issue to make threaded comments, as it's just trans_id and in case reply_to.  
-The issue is that translations have versions. We have to save in each comment both the trans_id the autoincremented ID, so we can see it the comment at any version, as well as having a popup to see to which version of the translation it was referring to.
+The issue is that translations have versions. We have to save in each comment both the trans_id the autoincremented ID, so we can see it the comment at any version, as well as having a popup to see to which version of the translation it was referring to.  
+A fun idea is making the older comments go above the translation when it's changed, so it's easier to see when the translation was last changed. Under the translation goes what wasn't taken care of.  
+
+I have in mind the FoOlRulez method here, where the translator has to fix his own translation upon comments. There should be a √ icon beside the comments so they can be accepted, and the translation go lower. This is JavaScript stuff.
 
 #### Attachments Datamapper Object (to be created)
 A very generic file entry. Let's say the group wants to add an HTML file along with the release with translation notes, this file will be included and downloadable anytime from the reader as single file or inside the ZIP.  
