@@ -33,7 +33,7 @@ Chapters will be hidden before release state has been set to public.
 We will have many bits of the same translation. Because we need each bubble separated and with coordinates, this will be basically a huge database of _translation of single lines_, rather than pages or whole chapters.  
 To keep the translation in order, we will link it to the release, and add a page_number field, to identify the page the translations belong to, without having to worry about having multiple chapters.  
 This would need an easy way to change page numbers in case pages are added in the middle, or removed.  
-Always create a new entry on save, and always grab the latest created. This way we achieve wiki versioning, but on single lines.  *because of this, the autoincremented ID can't be used, and we must use another ID, like trans_ID, to identify the bubble, and rather use autoincremented ID to define the version*
+Always create a new entry on save, and always grab the latest created. This way we achieve wiki versioning, but on single lines.  ***because of this, the autoincremented ID can't be used, and we must use another ID, like trans_ID, to identify the bubble, and rather use autoincremented ID to define the version.**  
 An import/export system would be very needed for this. Wiki export would work best, since it's predictable enough so it can be imported back.
 
 #### Comment Datamapper Object (to be created)
