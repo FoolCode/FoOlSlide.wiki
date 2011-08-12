@@ -1,1 +1,1 @@
-[Team system project][[Team-system-project]]
+[[Team-system-project]]
