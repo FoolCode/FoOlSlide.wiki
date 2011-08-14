@@ -47,3 +47,21 @@ I have in mind the FoOlRulez method here, where the translator has to fix his ow
 #### Attachments Datamapper Object (to be created)
 A very generic file entry. Let's say the group wants to add an HTML file along with the release with translation notes, this file will be included and downloadable anytime from the reader as single file or inside the ZIP.  
 It can also be used to share RAWs in private, and other props needed for the scanlation, like PSDs.
+
+## Interface
+### Priorities tab
+Priorities list should have no custom process points. This is to have it uniform in case there are joints: we can't have everyone with different process statuses. In change, we should have a decent list of statuses, and set the standard.
+
+* Translation
+* Proofreading (comprehends translation checking)
+* Proofreading finalization (translator go over fixes)
+* Cleaning
+* Typesetting
+* Editing (either Editing or Cleaning+Typesetting)
+* Post-editing proofreading (also Quality Check, term that should be abolished)
+* Post-editing proofreading finalization
+* Pre-release fixes (aka post-editing proofreading application)
+* Release (team leader can push it out)
+
+Each of these can be specified in a comment section, so there's no need for more statuses.  
+No need for % bars, we rather need for names of people to be bold when they should work, and gray-ish/green when they are done/not needed anymore. What we want the most is for names to be seen. The lines where the user is named should be highlighted, and there should be an "I'm done" button, so the process can go forth.
