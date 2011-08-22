@@ -21,3 +21,5 @@ All functions return {comics: [], chapters: [], pages: []} where the objects in 
  * basically used only to get the latest chapters. Most likely you'll be interested in inverting the direction.
 * $.foolslide.__readerChapter__({id: 0, comic_id: "", volume: "", chapter: "", subchapter: "", team_id: "", joint_id: "", forcePages: false, forceCache: false, slideUrl: plugin.settings.slideUrls[0]});
  * forcePages must be set to true to fetch the pages. slideUrl is always set to the first inserted. Only by ID will work in FoOlSlides on version 0.7.6 and less.
+
+__Use these as much as you want__, especially to get the single comic or the single chapter. It will call the server quite rarely.
