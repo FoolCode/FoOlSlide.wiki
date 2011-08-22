@@ -23,3 +23,29 @@ All functions return {comics: [], chapters: [], pages: []} where the objects in 
  * forcePages must be set to true to fetch the pages. slideUrl is always set to the first inserted. Only by ID will work in FoOlSlides on version 0.7.6 and less.
 
 __Use these as much as you want__, especially to get the single comic or the single chapter. It will call the server quite rarely.
+
+Example:
+
+	// at the moment where you attach it, it doesn't matter
+	$("#container").foolslide({slideUrls["http://foolrulez.org/slide"]});
+	var latest = $.foolslide.getChapters({direction: "desc"});
+
+### Status and how to use $.foolslide
+
+$.foolslideui() currently can only get the latest chapters in the sidebar, and spawn the homepage. It has quite some special effects. It creates the $.foolslide object, so use this only if possible
+
+__To make this work right with styles, you will have to use the same css file from the FoOlPad theme.__ Set the width of the sidebar to 316px.
+
+* $.foolslideui.__buildSidebar__(element);
+ * Inputs the necessary sidebar code inside any element.
+* $.foolslideui.__getLatest__();
+ * Builds a latest list. The links point to the right FoOlSlides. There might be an issue with the fact that the functions block the URL.
+* $.foolslideui.displayHome();
+ * Loads the homepage in the content window, with the three latest releases.
+
+Example:
+
+	// remember to link to the CSS file
+	$("#container").foolslideui({slideUrls["http://foolrulez.org/slide"]});
+	$.foolslide.buildSidebar("#mysidebar");
+	$.foolslide.getLatest();
