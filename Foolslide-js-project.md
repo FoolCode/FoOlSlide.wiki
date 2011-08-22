@@ -13,11 +13,11 @@ $.foolslide has available almost all API methods for the reader, beside the read
 
 All functions return {comics: [], chapters: [], pages: []} where the objects in the arrays are exactly the ones you'd have in the PHP version of FoOlSlide.
 
-* $.foolslide._readerComics_({direction: "a**sc", orderby: "name", per_page: 40, page: 1});
+* $.foolslide.__readerComics__({direction: "a**sc", orderby: "name", per_page: 40, page: 1});
  * returns just the comics in ordered array
-* $.foolslide._readerComic_({id: 0, stub: "", uniqid: "", orderby: "chapter", direction: "asc", slideUrl: plugin.settings.slideUrls[0], forceChapters: false, forceCache: false});
+* $.foolslide.__readerComic__({id: 0, stub: "", uniqid: "", orderby: "chapter", direction: "asc", slideUrl: plugin.settings.slideUrls[0], forceChapters: false, forceCache: false});
  * forceChapters must be set to true to fetch also the chapters. The direction and orderby is for the chapters. the url defaults to the first in the slideUrls array.
-* $.foolslide._readerChapters_({direction: "asc", orderby: "created", per_page: 40, page: 1});
+* $.foolslide.__readerChapters__({direction: "asc", orderby: "created", per_page: 40, page: 1});
  * basically used only to get the latest chapters. Most likely you'll be interested in inverting the direction.
-* $.foolslide._readerChapter_({id: 0, comic_id: "", volume: "", chapter: "", subchapter: "", team_id: "", joint_id: "", forcePages: false, forceCache: false, slideUrl: plugin.settings.slideUrls[0]});
+* $.foolslide.__readerChapter__({id: 0, comic_id: "", volume: "", chapter: "", subchapter: "", team_id: "", joint_id: "", forcePages: false, forceCache: false, slideUrl: plugin.settings.slideUrls[0]});
  * forcePages must be set to true to fetch the pages. slideUrl is always set to the first inserted. Only by ID will work in FoOlSlides on version 0.7.6 and less.
