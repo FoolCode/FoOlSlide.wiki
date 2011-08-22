@@ -40,7 +40,7 @@ __To make this work right with styles, you will have to use the same css file fr
  * Inputs the necessary sidebar code inside any element.
 * $.foolslideui.__getLatest__();
  * Builds a latest list. The links point to the right FoOlSlides. There might be an issue with the fact that the functions block the URL.
-* $.foolslideui.displayHome();
+* $.foolslideui.__displayHome__();
  * Loads the homepage in the content window, with the three latest releases.
 
 Example:
