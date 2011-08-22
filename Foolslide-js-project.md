@@ -11,9 +11,13 @@ $.foolslide and $.foolslideui are simply jQuery.variablename.
 
 $.foolslide has available almost all API methods for the reader, beside the readerTeam() that would get all the chapters by a team, and readerJoint(), that would get all the chapters by a joint. They're going to be there soon, as soon as I figure out how to avoid duplicating code.
 
-All functions return {comics: [], chapters: [], pages: [], teams: []}
+All functions return {comics: [], chapters: [], pages: []} where the objects in the arrays are exactly the ones you'd have in the PHP version of FoOlSlide.
 
 * $.foolslide.readerComics({direction: "asc", orderby: "name", per_page: 40, page: 1});
  * returns just the comics in ordered array
 * $.foolslide.readerComic({id: 0, stub: "", uniqid: "", orderby: "chapter", direction: "asc", slideUrl: plugin.settings.slideUrls[0], forceChapters: false, forceCache: false});
  * forceChapters must be set to true to fetch also the chapters. The direction and orderby is for the chapters. the url defaults to the first in the slideUrls array.
+* $.foolslide.readerChapters({direction: "asc", orderby: "created", per_page: 40, page: 1});
+ * basically used only to get the latest chapters. Most likely you'll be interested in inverting the direction.
+* $.foolslide.readerChapter({id: 0, comic_id: "", volume: "", chapter: "", subchapter: "", team_id: "", joint_id: "", forcePages: false, forceCache: false, slideUrl: plugin.settings.slideUrls[0]});
+ * forcePages must be set to true to fetch the pages. slideUrl is always set to the first inserted. Only by ID will work in FoOlSlides on version 0.7.6 and less.
